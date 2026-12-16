@@ -3,22 +3,34 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T05:42:58Z",
+  "generated_at": "2026-12-16T05:52:12Z",
   "installation_id": "206052c6-54ec-44cd-b63f-b36c0f2fae17",
   "integrity_flags": [],
-  "log_head_hash": "7af9c48a800a9f0e2f4e516391e17cf6e7248c88dd631cf4b8882492cb57f78e",
-  "log_head_seq": 12,
-  "previous_commit": "ef2f156731d800c1d522d45d327a994bc28569c1",
-  "previous_snapshot_hash": "b191c0a4d75d26f2e90eb28df490379af8c4d0b5d8f4d39932ddbb37d08ef08e",
+  "log_head_hash": "c8756989d64e90371a3c89a933b2d8873e1abd909c22ae75801e313dc3dca576",
+  "log_head_seq": 22,
+  "previous_commit": "83606ad334c9c2ac4c427742f5152ae3664a441c",
+  "previous_snapshot_hash": "20cb10890c235483188ab2f41f552f1f7993e6cb1cddcaf5af0ce125ce5a1e70",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7c814d5d-14ab-4ab0-bff2-dc87030c2661",
+  "snapshot_id": "60d4dec8-a98c-4cff-83a7-098c89d9c853",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
       {
         "earned_at": "2026-12-16T04:37:13Z",
         "id": "first_steps"
+      },
+      {
+        "earned_at": "2026-12-16T05:44:17Z",
+        "id": "first_mastery"
+      },
+      {
+        "earned_at": "2026-12-16T05:52:09Z",
+        "id": "module_complete"
+      },
+      {
+        "earned_at": "2026-12-16T05:52:09Z",
+        "id": "module_mastered"
       }
     ],
     "modules": [
@@ -53,7 +65,7 @@
           },
           {
             "activity_id": "m1-doubling",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -126,7 +138,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m1-big-o-hashing"
       },
       {
@@ -578,7 +593,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 72
+    "xp_total": 76
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
